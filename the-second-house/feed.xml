@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>The Second House</title>
+    <link>https://scottblaine.com/the-second-house/</link>
+    <atom:link href="https://scottblaine.com/the-second-house/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Three Nebraskans discuss four stories from the Flatwater Free Press each week. Ruth Jensen, Alejandra Ramirez, and Matt Hayes sit in judgment on the state's news — the people are the second house.</description>
+    <language>en-us</language>
+    <itunes:author>Ruth Jensen, Alejandra Ramirez, and Matt Hayes</itunes:author>
+    <itunes:summary>Three Nebraskans discuss four stories from the Flatwater Free Press each week. Ruth Jensen, Alejandra Ramirez, and Matt Hayes sit in judgment on the state's news — the people are the second house.</itunes:summary>
+    <itunes:image href="https://scottblaine.com/the-second-house/cover.jpg"/>
+    <itunes:category text="News"/>
+    <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>The Second House: Lori Potter, Helmets, Ranchers, and Union Pacific</title>
+      <description>Ruth Jensen, Alejandra Ramirez, and Matt Hayes discuss four stories from the Flatwater Free Press: Lori Potter's career and local news, the motorcycle helmet repeal study, beef-on-dairy ranchers and Blackshirt Feeders, and the Union Pacific merger.</description>
+      <pubDate>Fri, 11 Dec 2026 20:00:00 +0000</pubDate>
+      <guid isPermaLink="false">the-second-house-ep-2026-12-11</guid>
+      <enclosure url="https://github.com/blaisco/blaisco.github.io/releases/download/ep-2026-12-11/the-second-house-2026-12-11.mp3" length="17144278" type="audio/mpeg"/>
+      <itunes:duration>0:31:19</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>The Second House: Petersen, Buffett, and Nebraska's Aging Dams</title>
+      <description>Ruth Jensen, Alejandra Ramirez, and Matt Hayes discuss four stories from the Flatwater Free Press: Scott Petersen and voting changes, Warren Buffett's death and philanthropy, Nebraska's aging dams, and Fleeced in Fairbury.</description>
+      <pubDate>Fri, 04 Dec 2026 20:00:00 +0000</pubDate>
+      <guid isPermaLink="false">the-second-house-ep-2026-12-04</guid>
+      <enclosure url="https://github.com/blaisco/blaisco.github.io/releases/download/ep-2026-12-04/the-second-house-2026-12-04.mp3" length="16162682" type="audio/mpeg"/>
+      <itunes:duration>0:29:21</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
